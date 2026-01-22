@@ -13,7 +13,7 @@ async function init() {
         const pokemonDetails = await fetchAllPokemonDetails(pokemonList);
         renderPokemonList(pokemonContainer, pokemonDetails);
     } catch (error) {
-        console.error("Erreur lors du chargement :", error);
+        console.error("Error during the loading:", error);
         showError(pokemonContainer, "Unable to load Pokemons, please try again.");
     }
 }
