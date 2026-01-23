@@ -24,7 +24,7 @@
 
 *,
 *::before,
-::after {
+*::after {
     box-sizing: border-box;
 }
 
@@ -47,9 +47,10 @@
     --color-gba-shell-dark: #5c4a9e;
     --color-gba-shell-light: #9d8ce0;
     --color-gba-screen-bezel: #282828;
-    --color-gba-button-a: #a22;
-    --color-gba-button-b: #a22;
+    --color-gba-button-a: #8b2252;
+    --color-gba-button-b: #8b2252;
     --color-gba-dpad: #2a2a2a;
+    --color-gba-small-button: #4a4a6a;
 
     --color-screen-background: #98cb98;
     --color-screen-background-light: #c4e8c4;
@@ -86,9 +87,7 @@
     --border-radius-small: 4px;
     --border-radius-medium: 8px;
     --border-radius-large: 20px;
-    --border-radius-gba: 12px;
 }
-
 
 body {
     font-family: var(--font-family-readable);
@@ -100,4 +99,378 @@ body {
     justify-content: center;
     padding: var(--spacing-medium);
     gap: var(--spacing-medium);
+}
+
+.gameboy-advance {
+    background: linear-gradient(180deg, var(--color-gba-shell-light) 0%, var(--color-gba-shell) 50%, var(--color-gba-shell-dark) 100%);
+    border-radius: 20px 20px 60px 60px;
+    padding: var(--spacing-medium) var(--spacing-large);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.5),
+        inset 0 2px 4px rgba(255, 255, 255, 0.25),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 900px;
+    width: 100%;
+}
+
+.gameboy-advance__header {
+    text-align: center;
+    margin-bottom: var(--spacing-small);
+}
+
+.gameboy-advance__logo {
+    font-family: var(--font-family-readable);
+    font-size: var(--font-size-small);
+    font-weight: 700;
+    color: var(--color-gba-shell-dark);
+    text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.4);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.gameboy-advance__body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-medium);
+}
+
+.gameboy-advance__left-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-medium);
+    width: 100px;
+}
+
+.gameboy-advance__right-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-medium);
+    width: 100px;
+}
+
+.gameboy-advance__dpad {
+    width: 70px;
+    height: 70px;
+    background-color: var(--color-gba-dpad);
+    clip-path: polygon(
+        33% 0%, 66% 0%, 66% 33%, 100% 33%, 100% 66%, 66% 66%, 66% 100%, 33% 100%, 33% 66%, 0% 66%, 0% 33%, 33% 33%
+    );
+    box-shadow: 
+        inset 0 2px 4px rgba(0, 0, 0, 0.6),
+        0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.gameboy-advance__screen-container {
+    flex: 1;
+    max-width: 600px;
+}
+
+.gameboy-advance__screen {
+    background-color: var(--color-gba-screen-bezel);
+    border-radius: var(--border-radius-medium);
+    padding: 12px;
+    box-shadow: 
+        inset 0 4px 12px rgba(0, 0, 0, 0.7),
+        0 2px 4px rgba(255, 255, 255, 0.1);
+}
+
+.gameboy-advance__screen-logo {
+    display: block;
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-tiny);
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: var(--spacing-extra-small);
+}
+
+.gameboy-advance__right-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-medium);
+    min-width: 80px;
+}
+
+.gameboy-advance__buttons {
+    display: flex;
+    gap: 8px;
+    transform: rotate(-25deg);
+}
+
+.gameboy-advance__button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #a83260, var(--color-gba-button-a));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-tiny);
+    color: rgba(0, 0, 0, 0.5);
+    box-shadow: 
+        0 4px 8px rgba(0, 0, 0, 0.4),
+        inset 0 2px 4px rgba(255, 255, 255, 0.3),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.2);
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+.gameboy-advance__button--a {
+    margin-top: -10px;
+}
+
+.gameboy-advance__speaker {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-top: var(--spacing-small);
+}
+
+.gameboy-advance__speaker-line {
+    width: 30px;
+    height: 3px;
+    background-color: var(--color-gba-shell-dark);
+    border-radius: 2px;
+}
+
+.gameboy-advance__bottom-controls {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-large);
+    margin-top: var(--spacing-medium);
+}
+
+.gameboy-advance__small-button {
+    width: 40px;
+    height: 12px;
+    background: linear-gradient(180deg, var(--color-gba-small-button), #3a3a5a);
+    border-radius: 6px;
+    box-shadow: 
+        inset 0 1px 2px rgba(255, 255, 255, 0.2),
+        0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.pokedex-header {
+    background-color: var(--color-screen-background-dark);
+    color: var(--color-screen-text);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border: 3px solid var(--color-screen-border);
+    border-bottom: none;
+    text-align: center;
+}
+
+.pokedex-header__title {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-large);
+    text-transform: uppercase;
+    margin-bottom: var(--spacing-extra-small);
+}
+
+.pokedex-header__subtitle {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-tiny);
+}
+
+.pokedex-content {
+    background-color: var(--color-screen-background);
+    border: 3px solid var(--color-screen-border);
+    padding: var(--spacing-small);
+    min-height: 250px;
+    max-height: 300px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-screen-background-dark) var(--color-screen-background-light);
+}
+
+.pokedex-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.pokedex-content::-webkit-scrollbar-track {
+    background: var(--color-screen-background-light);
+    border-left: 2px solid var(--color-screen-border);
+}
+
+.pokedex-content::-webkit-scrollbar-thumb {
+    background-color: var(--color-screen-background-dark);
+    border: 1px solid var(--color-screen-border);
+}
+
+.pokedex-footer {
+    background-color: var(--color-gba-screen-bezel);
+    color: #666;
+    padding: var(--spacing-small);
+    border-radius: 0 0 var(--border-radius-small) var(--border-radius-small);
+    text-align: center;
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-tiny);
+}
+
+.pokedex-footer a {
+    color: #888;
+}
+
+.pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-small);
+}
+
+.pokemon-card {
+    background-color: var(--color-screen-background-light);
+    border: 2px solid var(--color-screen-border);
+    padding: var(--spacing-small);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.1s, background-color 0.1s;
+}
+
+.pokemon-card:hover {
+    background-color: var(--color-screen-background);
+    transform: scale(1.02);
+}
+
+.pokemon-card__number {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-small);
+    color: var(--color-screen-text-light);
+}
+
+.pokemon-card__sprite {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.pokemon-card__name {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-tiny);
+    color: var(--color-screen-text);
+    text-transform: uppercase;
+    margin-top: var(--spacing-extra-small);
+}
+
+.pokemon-card__types {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: var(--spacing-extra-small);
+}
+
+.pokemon-type {
+    font-family: var(--font-family-pixel);
+    font-size: 0.4rem;
+    padding: 2px 4px;
+    border: 1px solid var(--color-screen-border);
+    text-transform: uppercase;
+    background-color: var(--color-screen-background);
+    color: var(--color-screen-text);
+}
+
+.pokemon-type--normal { background-color: var(--color-type-normal); }
+.pokemon-type--fire { background-color: var(--color-type-fire); }
+.pokemon-type--water { background-color: var(--color-type-water); }
+.pokemon-type--electric { background-color: var(--color-type-electric); color: var(--color-screen-text); }
+.pokemon-type--grass { background-color: var(--color-type-grass); }
+.pokemon-type--ice { background-color: var(--color-type-ice); color: var(--color-screen-text); }
+.pokemon-type--fighting { background-color: var(--color-type-fighting); }
+.pokemon-type--poison { background-color: var(--color-type-poison); }
+.pokemon-type--ground { background-color: var(--color-type-ground); color: var(--color-screen-text); }
+.pokemon-type--flying { background-color: var(--color-type-flying); }
+.pokemon-type--psychic { background-color: var(--color-type-psychic); }
+.pokemon-type--bug { background-color: var(--color-type-bug); }
+.pokemon-type--rock { background-color: var(--color-type-rock); }
+.pokemon-type--ghost { background-color: var(--color-type-ghost); }
+.pokemon-type--dragon { background-color: var(--color-type-dragon); }
+.pokemon-type--dark { background-color: var(--color-type-dark); }
+.pokemon-type--steel { background-color: var(--color-type-steel); color: var(--color-screen-text); }
+.pokemon-type--fairy { background-color: var(--color-type-fairy); color: var(--color-screen-text); }
+
+.loading {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-small);
+    color: var(--color-screen-text);
+    text-align: center;
+    padding: var(--spacing-extra-large);
+}
+
+.error {
+    font-family: var(--font-family-pixel);
+    font-size: var(--font-size-small);
+    color: var(--color-type-fire);
+    text-align: center;
+    padding: var(--spacing-extra-large);
+}
+
+.legal-footer {
+    color: #666;
+    font-size: var(--font-size-small);
+    text-align: center;
+    font-family: var(--font-family-readable);
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    :root {
+        --font-size-tiny: 0.4rem;
+        --font-size-small: 0.5rem;
+        --font-size-base: 0.625rem;
+        --font-size-heading: 0.75rem;
+    }
+
+    body {
+        padding: var(--spacing-small);
+    }
+
+    .gameboy-advance {
+        padding: var(--spacing-small);
+        border-radius: 12px 12px 30px 30px;
+    }
+
+    .gameboy-advance__body {
+        flex-direction: column;
+    }
+
+    .gameboy-advance__left-controls,
+    .gameboy-advance__right-controls {
+        display: none;
+    }
+
+    .gameboy-advance__bottom-controls {
+        display: none;
+    }
+
+    .gameboy-advance__screen-container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .pokemon-grid {
+        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    }
+
+    .pokemon-card__sprite {
+        width: 48px;
+        height: 48px;
+    }
+
+    .pokedex-content {
+        max-height: 55vh;
+    }
 }

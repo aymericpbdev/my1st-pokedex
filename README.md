@@ -1,6 +1,11 @@
 # my1st-pokedex
 
-## Fonts utilisés : Atkinson Hyperlegible Next Regular/Regular Italic/Bold/Bold Italic<br>https://www.brailleinstitute.org/freefont/ 
+## Fonts utilisés : Atkinson Hyperlegible Next Regular/Regular Italic/Bold/Bold Italic<br>https://www.brailleinstitute.org/freefont/<br>
+
+### Outils utilisées :
+- Pour les couleurs des types https://bulbapedia.bulbagarden.net/wiki/Category:Type_color_templates
+- Pour la modernisation des couleurs GBA/Pokemon Red&Blue https://coolors.co/ & https://webaim.org/resources/contrastchecker/ & https://lospec.com/palette-list/nintendo-gameboy-bgb
+- Pipette de couleur pour la base GBA
 
 ### Concepts clés travaillés :
 - async/await

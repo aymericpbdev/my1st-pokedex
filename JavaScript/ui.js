@@ -12,7 +12,7 @@ export function createPokemonCard(pokemon) {
     <img class="pokemon-card_sprite" src="${pokemon.sprites.front_default}" alt="Sprite of ${pokemon.name}" loading="lazy">
     <h3 class="pokemon-card_name">${pokemon.name}</h3>
     <div class="pokemon-card_types">
-        ${types.map(type => `<span class="pokemon-type pokemon-type-${type}">${type}</span>`).join("")}
+        ${types.map(type => `<span class="pokemon-type pokemon-type--${type}">${type}</span>`).join("")}
     </div>
     `;
 

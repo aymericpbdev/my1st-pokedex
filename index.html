@@ -9,31 +9,47 @@
     <body>
         <div class="gameboy-advance">
             <header class="gameboy-advance__header">
-                <span class="gameboy-advance__logo">GAME BOY ADVANCE</span>
+                <span class="gameboy-advance__logo">Nintendo</span>
             </header>
-            <div class="gameboy-advance__screen">
-                <header class="pokedex-header">
-                    <h1 class="pokedex-header__title">Pokédex</h1>
-                    <p class="pokedex-header__subtitle">Kanto - 1st Generation</p>
-                </header>
-                <main class="pokedex-content">
-                    <section>
-                        <h2 class="visually-hidden">Pokemon List</h2>
-                        <div id="pokemon-container" class="pokemon-grid">
-                            <!--Fiches des pokemons via JS-->
-                        </div>
-                    </section>
-                </main>
-                <footer class="pokedex-footer">
-                    <p>Data from <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a></p>
-                </footer>
-            </div>
-            <div class="gameboy-advance__controls">
-                <div class="gameboy-advance__dpad"></div>
-                <div class="gameboy-advance__buttons">
-                    <span class="gameboy-advance__button gameboy-advance__button--b">B</span>
-                    <span class="gameboy-advance__button gameboy-advance__button--a">A</span>
+            <div class="gameboy-advance__body">
+                <div class="gameboy-advance__left-controls">
+                    <div class="gameboy-advance__dpad"></div>
                 </div>
+                <div class="gameboy-advance__screen-container">
+                    <div class="gameboy-advance__screen">
+                        <header class="pokedex-header">
+                            <h1 class="pokedex-header__title">Pokédex</h1>
+                            <p class="pokedex-header__subtitle">Kanto - 1st Generation</p>
+                        </header>
+                        <main class="pokedex-content">
+                            <section>
+                                <h2 class="visually-hidden">Pokemon List</h2>
+                                <div id="pokemon-container" class="pokemon-grid">
+                                    <!--Fiches des pokemons via JS-->
+                                </div>
+                            </section>
+                        </main>
+                        <footer class="pokedex-footer">
+                            <span class="gameboy-advance__screen-logo">Game Boy Advance</span>
+                            <p>Data from <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a></p>
+                        </footer>
+                    </div>
+                </div>
+                <div class="gameboy-advance__right-controls">
+                    <div class="gameboy-advance__buttons">
+                        <span class="gameboy-advance__button gameboy-advance__button--b">B</span>
+                        <span class="gameboy-advance__button gameboy-advance__button--a">A</span>
+                    </div>
+                    <div class="gameboy-advance__speaker">
+                        <div class="gameboy-advance__speaker-line"></div>
+                        <div class="gameboy-advance__speaker-line"></div>
+                        <div class="gameboy-advance__speaker-line"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="gameboy-advance__bottom-controls">
+                <div class="gameboy-advance__small-button"></div>
+                <div class="gameboy-advance__small-button"></div>
             </div>
         </div>
         <footer class="legal-footer">
