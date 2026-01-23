@@ -7,20 +7,36 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <header class="main">
-            <h1>Pokedex</h1>
-            <p>First Generation - Kanto</p>
-        </header>
-        <main>
-            <section>
-                <h2>Pokemon List</h2>
-                <div id="pokemon-container" class="pokemon-grid">
-                    <!--Fiches des pokemons via JS-->
+        <div class="gameboy-advance">
+            <header class="gameboy-advance__header">
+                <span class="gameboy-advance__logo">GAME BOY ADVANCE</span>
+            </header>
+            <div class="gameboy-advance__screen">
+                <header class="pokedex-header">
+                    <h1 class="pokedex-header__title">Pokédex</h1>
+                    <p class="pokedex-header__subtitle">Kanto - 1st Generation</p>
+                </header>
+                <main class="pokedex-content">
+                    <section>
+                        <h2 class="visually-hidden">Pokemon List</h2>
+                        <div id="pokemon-container" class="pokemon-grid">
+                            <!--Fiches des pokemons via JS-->
+                        </div>
+                    </section>
+                </main>
+                <footer class="pokedex-footer">
+                    <p>Data from <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a></p>
+                </footer>
+            </div>
+            <div class="gameboy-advance__controls">
+                <div class="gameboy-advance__dpad"></div>
+                <div class="gameboy-advance__buttons">
+                    <span class="gameboy-advance__button gameboy-advance__button--b">B</span>
+                    <span class="gameboy-advance__button gameboy-advance__button--a">A</span>
                 </div>
-            </section>
-        </main>
-        <footer>
-            <p>Learning API with this project - <a href="https://pokeapi.co/" target="_blank" rel="noopener noreferrer">PokéAPI</a></p>
+            </div>
+        </div>
+        <footer class="legal-footer">
             <p>Pokemon © Nintendo / Game Freak / The Pokemon Company</p>
         </footer>
         <script type="module" src="JavaScript/main.js"></script>
