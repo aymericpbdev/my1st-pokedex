@@ -161,6 +161,8 @@ body {
     box-shadow: 
         inset 0 2px 4px rgba(0, 0, 0, 0.6),
         0 2px 4px rgba(0, 0, 0, 0.3);
+     /* BELYAMINE*/
+    position: relative;
 }
 
 .gameboy-advance__screen-container {
@@ -425,6 +427,54 @@ body {
     white-space: nowrap;
     border: 0;
 }
+
+/* belyamine */
+
+.pokemon-card.selected {
+    background-color: var(--color-screen-background-dark);
+    border-width: 3px;
+    border-color: var(--color-screen-text);
+    transform: scale(1.05);
+}
+
+.dpad-button {
+    position: absolute;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    color: transparent;
+    font-size: 0;
+}
+
+.haut {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.bas {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.gauche {
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.droite {
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* FIN */
+
 
 @media (max-width: 768px) {
     :root {
